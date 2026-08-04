@@ -665,15 +665,37 @@ p {
 
 
 .venue {
+    display: flex;
+    align-items: center;
+    gap: 0.6rem;
+    margin: 1rem 0;
+}
 
+.venue-link {
+    display: inline-block;
+    padding: 5px 12px;
+    background: #387859;      /* your accent green */
+    color: #fff;
+    border-radius: 999px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.2s ease;
+}
 
-    font-family:var(--mono);
+.venue-link:hover {
+    background: #275d43;
+    transform: translateY(-1px);
+}
 
-    font-size:.75rem;
-
-    color:var(--muted);
-
-
+.core-badge {
+    display: inline-block;
+    padding: 5px 10px;
+    border-radius: 999px;
+    background: #edf7f0;
+    color: #2f6f4f;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-decoration: none;
 }
 
 
