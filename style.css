@@ -869,3 +869,618 @@ section {
 
 
 }
+
+
+
+
+
+
+/* ==========================================================
+   CV PAGE
+========================================================== */
+
+
+.nav-logo a {
+
+    color:inherit;
+
+}
+
+.nav-logo a:hover {
+
+    text-decoration:none;
+
+}
+
+nav a.active {
+
+    color:var(--accent);
+
+}
+
+
+
+.cv-header {
+
+    padding:6rem 0 2.5rem;
+
+    border-bottom:1px solid var(--border);
+
+}
+
+.cv-tagline {
+
+    font-family:var(--mono);
+
+    font-size:.75rem;
+
+    letter-spacing:.12em;
+
+    text-transform:uppercase;
+
+    color:var(--accent);
+
+    margin-bottom:1.2rem;
+
+}
+
+.cv-contact {
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:.5rem 1.5rem;
+
+    font-size:.9rem;
+
+}
+
+
+
+.cv-body {
+
+    padding-top:3rem;
+
+}
+
+.cv-grid {
+
+    display:grid;
+
+    grid-template-columns:1fr 270px;
+
+    gap:3.5rem;
+
+    align-items:start;
+
+}
+
+.cv-section {
+
+    margin-bottom:2.8rem;
+
+}
+
+.cv-heading {
+
+    font-family:var(--mono);
+
+    font-size:.72rem;
+
+    font-weight:500;
+
+    letter-spacing:.2em;
+
+    text-transform:uppercase;
+
+    color:var(--accent);
+
+    padding-bottom:.6rem;
+
+    margin-bottom:1.4rem;
+
+    border-bottom:1px solid var(--border);
+
+}
+
+
+
+.cv-entry {
+
+    margin-bottom:1.8rem;
+
+}
+
+.cv-entry-head {
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:baseline;
+
+    gap:1rem;
+
+}
+
+.cv-entry h3 {
+
+    margin:0;
+
+}
+
+.cv-date {
+
+    font-family:var(--mono);
+
+    font-size:.78rem;
+
+    color:var(--muted);
+
+    white-space:nowrap;
+
+}
+
+.cv-org {
+
+    color:var(--accent);
+
+    font-size:.95rem;
+
+    margin-bottom:.5rem;
+
+}
+
+.cv-place {
+
+    color:var(--muted);
+
+}
+
+.cv-entry ul {
+
+    padding-left:1.1rem;
+
+    color:#41413c;
+
+    font-size:.95rem;
+
+}
+
+.cv-entry li {
+
+    margin-bottom:.25rem;
+
+}
+
+
+
+.cv-pub {
+
+    border-left:3px solid var(--accent-light);
+
+    padding:.2rem 0 .2rem 1rem;
+
+    margin-bottom:1.1rem;
+
+}
+
+.cv-pub > a {
+
+    color:var(--text);
+
+    font-weight:500;
+
+    line-height:1.45;
+
+    display:block;
+
+}
+
+.cv-pub > a:hover {
+
+    color:var(--accent);
+
+}
+
+.cv-venue {
+
+    color:var(--accent);
+
+    font-size:.9rem;
+
+}
+
+.cv-more {
+
+    font-size:.9rem;
+
+    color:var(--muted);
+
+    margin-top:1.5rem;
+
+}
+
+
+
+.cv-side {
+
+    background:var(--surface);
+
+    border:1px solid var(--border);
+
+    border-radius:8px;
+
+    padding:2rem 1.6rem .5rem;
+
+}
+
+.cv-side .cv-section {
+
+    margin-bottom:2.2rem;
+
+}
+
+.cv-focus {
+
+    margin-bottom:1.1rem;
+
+}
+
+.cv-focus h3 {
+
+    font-size:1rem;
+
+    margin-bottom:.15rem;
+
+}
+
+.cv-focus p {
+
+    font-size:.9rem;
+
+    color:var(--muted);
+
+    margin-bottom:0;
+
+    line-height:1.55;
+
+}
+
+.cv-skill-group {
+
+    margin-bottom:1rem;
+
+}
+
+.cv-label {
+
+    font-family:var(--mono);
+
+    font-size:.68rem;
+
+    letter-spacing:.14em;
+
+    text-transform:uppercase;
+
+    color:var(--muted);
+
+    margin-bottom:.4rem;
+
+}
+
+.chips {
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:.4rem;
+
+}
+
+.chips span {
+
+    font-size:.82rem;
+
+    border:1px solid var(--border);
+
+    border-radius:4px;
+
+    padding:.1rem .55rem;
+
+    background:var(--bg);
+
+}
+
+.cv-lang {
+
+    display:flex;
+
+    justify-content:space-between;
+
+    font-size:.92rem;
+
+    margin-bottom:.3rem;
+
+}
+
+.cv-lang span:last-child {
+
+    color:var(--muted);
+
+}
+
+
+
+@media(max-width:800px){
+
+.cv-header {
+
+    padding-top:3.5rem;
+
+}
+
+.cv-grid {
+
+    grid-template-columns:1fr;
+
+    gap:1rem;
+
+}
+
+.cv-entry-head {
+
+    flex-direction:column;
+
+    gap:0;
+
+}
+
+}
+
+
+
+@media print {
+
+nav,
+footer,
+body::before {
+
+    display:none;
+
+}
+
+body {
+
+    background:white;
+
+    font-size:12px;
+
+}
+
+.cv-header {
+
+    padding:0 0 1rem;
+
+}
+
+.cv-body {
+
+    padding-top:1.5rem;
+
+}
+
+.section-container {
+
+    width:100%;
+
+}
+
+.cv-grid {
+
+    grid-template-columns:1fr 220px;
+
+    gap:2rem;
+
+}
+
+.cv-entry,
+.cv-pub,
+.cv-focus {
+
+    break-inside:avoid;
+
+}
+
+}
+
+.cv-pointer {
+
+    font-size:.9rem;
+
+    color:var(--muted);
+
+    margin:1.4rem 0 0;
+
+}
+
+
+
+
+
+
+/* ==========================================================
+   LANDING PAGE: FRIENDLY TOUCHES
+========================================================== */
+
+
+.wave {
+
+    display:inline-block;
+
+    transform-origin:70% 70%;
+
+    animation:wave 2.2s ease-in-out 0.6s 2;
+
+    cursor:default;
+
+}
+
+.wave:hover {
+
+    animation:wave 1.2s ease-in-out;
+
+}
+
+@keyframes wave {
+
+    0%, 60%, 100% { transform:rotate(0deg); }
+    10%, 30%     { transform:rotate(14deg); }
+    20%          { transform:rotate(-8deg); }
+    40%          { transform:rotate(-4deg); }
+    50%          { transform:rotate(10deg); }
+
+}
+
+.rotating {
+
+    display:inline-block;
+
+    white-space:nowrap;
+
+    text-align:left;
+
+    vertical-align:bottom;
+
+    color:var(--accent);
+
+    font-style:italic;
+
+    transition:opacity .3s ease, transform .3s ease;
+
+}
+
+.rotating.out {
+
+    opacity:0;
+
+    transform:translateY(-6px);
+
+}
+
+.hero-nudge {
+
+    font-size:.95rem;
+
+    color:var(--muted);
+
+}
+
+.section-lead {
+
+    color:var(--muted);
+
+    margin-top:-.6rem;
+
+    margin-bottom:2rem;
+
+}
+
+
+
+.contact {
+
+    border-top:1px solid var(--border);
+
+}
+
+.contact-actions {
+
+    display:flex;
+
+    flex-wrap:wrap;
+
+    gap:.8rem;
+
+    margin-top:1.5rem;
+
+}
+
+button.button {
+
+    font:inherit;
+
+    background:transparent;
+
+    cursor:pointer;
+
+}
+
+
+
+@media(max-width:800px){
+
+/* On small screens the word gets its own centred line, so the prefix stays fixed */
+.rotating {
+
+    display:block;
+
+    width:auto !important;
+
+    text-align:center;
+
+}
+
+.contact-actions {
+
+    justify-content:center;
+
+}
+
+.contact .section-container {
+
+    text-align:center;
+
+}
+
+}
+
+
+
+@media (prefers-reduced-motion: reduce) {
+
+.wave,
+.wave:hover {
+
+    animation:none;
+
+}
+
+}
+
+
+
+/* Hero buttons: green fading from dark to light, then a warm "Say hi!" */
+
+.button.fade-1 { background:#245c34; border-color:#245c34; color:#fff; }
+.button.fade-2 { background:#3a7a4b; border-color:#3a7a4b; color:#fff; }
+.button.fade-3 { background:#8cbf98; border-color:#8cbf98; color:var(--text); }
+.button.fade-4 { background:#cfe4d3; border-color:#cfe4d3; color:var(--text); }
+
+.button.say-hi { background:#eec871; border-color:#eec871; color:var(--text); }
+
+.button.fade-1:hover,
+.button.fade-2:hover,
+.button.fade-3:hover,
+.button.fade-4:hover,
+.button.say-hi:hover {
+
+    filter:brightness(1.08);
+
+    transform:translateY(-2px);
+
+    border-color:transparent;
+
+}
